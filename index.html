@@ -181,6 +181,27 @@ transition: 0.3s;
         background-position: 100px 100px;
     }
 }
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 12px;
+    background: #2563eb;
+    color: white;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #1d4ed8;
+    transform: translateY(-3px);
+}
 </style>
 
 <meta charset="UTF-8">
@@ -235,6 +256,13 @@ transition: 0.3s;
 <button onclick="alert('Bienvenue sur mon site !')">Découvrir mon site</button>
 <h2 id="contact">Me contacter</h2>
 <p>Tu peux me retrouver bientôt sur mes réseaux sociaux !</p>
+<div class="social-links">
+    <a href="https://www.tiktok.com/@juls.7g" target="_blank">TikTok : @juls.7g</a>
+
+    <a href="https://www.instagram.com/juls.7g/" target="_blank">Instagram : @juls.7g</a>
+
+    <a href="https://www.snapchat.com/add/gameurduytb" target="_blank">Snapchat : gameurduytb</a>
+</div>
 <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
     ↑ Retour en haut
 </button>
