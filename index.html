@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<link rel="icon" type="image/png" href="images/favicon.png?v=2">
+<style>
+button {
+background-color: #007bff;
+color: white;
+padding: 12px 25px;
+border: none;
+border-radius: 10px;
+box-shadow: 0 0 10px #007bff;
+cursor: pointer;
+transition: 0.3s;
+}
+button:hover {
+background-color: #0056b3;
+}
+img {
+    transition: 0.3s;
+    max-width: 100%;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+.carte {
+    animation: apparition 1.5s ease;
+    background-color: #1e1e1e;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 600px;
+    box-shadow: 0 0 15px #00bfff;
+    transition: 0.3s;
+}
+.carte p {
+    text-shadow: 0 0 5px #00bfff;
+}
+.carte:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px #00bfff;
+    transition: 0.3s;
+}
+.avatar {
+    width: 180px;
+height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00bfff;
+    box-shadow: 0 0 15px #00bfff;
+    display: block;
+margin: 15px auto;
+}
+.avatar:hover {
+    box-shadow: 0 0 30px #00bfff;
+    transform: scale(1.08);
+    transition: 0.3s;
+}
+nav {
+    margin-bottom: 20px;
+    footer {
+    background-color: #007bff;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+footer:hover {
+    background-color: #0056b3;
+    transition: 0.3s;
+}
+    background-color: #007bff;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    transform: scale(1.1);
+    color: #00bfff;
+    text-shadow: 0 0 10px #00bfff;
+    transition: 0.3s;
+}
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+body {
+    animation: apparition 1.5s ease;
+    transition: background 0.5s ease, color 0.5s ease;
+h2 {
+    text-shadow: 0 0 10px #00bfff;
+    animation: apparition 3s ease;
+}
+p {
+    animation: apparition 2s ease;
+}
+font-size: 16px;
+background: linear-gradient(135deg, #121212, #001f3f);
+color: white;
+font-family: Arial;
+text-align: center;
+}
+h1 {
+color: #00bfff;
+text-shadow: 0 0 10px #00bfff;
+animation: apparition 2s ease;
+}
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+body.clair {
+    background: linear-gradient(135deg, #ffffff, #dbeafe);
+    color: #222222;
+}
+
+body.clair .carte {
+    transition: background-color 0.5s ease, box-shadow 0.5s ease;
+    background-color: #f0f0f0;
+    box-shadow: 0 0 15px #007bff;
+}
+
+body.clair nav {
+    background-color: #eeeeee;
+}
+#themeBtn {
+    box-shadow: 0 0 10px #00bfff;
+transition: 0.3s;
+    margin-bottom: 20px;
+}
+#themeBtn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #00bfff;
+}
+#progression {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 5px;
+    width: 0%;
+    background-color: #00bfff;
+    box-shadow: 0 0 10px #00bfff;
+    z-index: 9999;
+}
+#particules {
+    animation: bougerParticules 20s linear infinite;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    background-image: radial-gradient(#00bfff 1px, transparent 1px);
+    background-size: 50px 50px;
+    opacity: 0.25;
+}
+@keyframes bougerParticules {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 100px 100px;
+    }
+}
+</style>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon premier site</title>
+<body>
+<div id="progression"></div>
+<button id="themeBtn" onclick="changerTheme()">☀️ Mode clair</button>
+<nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#jeux">Jeux vidéo</a>
+    <a href="#football">Football</a>
+    <a href="#videos">Vidéos YouTube</a>
+    <a href="#contact">Contact</a>
+</nav>
+<section id="videos" class="carte">
+    <h2>Mes vidéos YouTube 🎬</h2>
+    <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube-nocookie.com/embed/ns6E9r5YFO8"
+    title="Ma vidéo YouTube"
+    frameborder="0"
+    allowfullscreen>
+</iframe>
+    <p>Retrouve ici mes vidéos gaming !</p>
+</section>
+<h1>Bienvenue sur mon site !</h1>
+<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600" alt="Ambiance gaming" width="600" style="border-radius: 20px;">
+<div class="carte">
+<h2 id="accueil">Qui suis-je ?</h2>
+<img src="images/avatar-gaming.png" alt="Mon avatar gaming" class="avatar">
+<p>Salut ! Moi, c'est <strong>Jules</strong>, j'ai <strong>14 ans</strong>.</p>
+
+<p>Je suis passionné par les <strong>jeux vidéo</strong>, le <strong>football</strong> et l'<strong>informatique</strong>.</p>
+
+<p>J'aime apprendre de nouvelles choses, notamment créer et améliorer des sites Internet.</p>
+
+<p>Bienvenue sur mon site ! 😊</p>
+</div>
+<div class="carte">
+<h2 id="jeux">Mes passions</h2>
+<ul>
+<li>Les jeux vidéo</li>
+<li>L'informatique</li>
+<li id="football">Le football</li>
+<li id="videos"><a href="#videos">Vidéos YouTube</a></li>
+</ul>
+</div>
+<button onclick="alert('Bienvenue sur mon site !')">Découvrir mon site</button>
+<h2 id="contact">Me contacter</h2>
+<p>Tu peux me retrouver bientôt sur mes réseaux sociaux !</p>
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑ Retour en haut
+</button>
+<script>
+function changerTheme() {
+    document.body.classList.toggle("clair");
+
+    let bouton = document.getElementById("themeBtn");
+
+    if (document.body.classList.contains("clair")) {
+        bouton.textContent = "🌙 Mode sombre";
+    } else {
+        bouton.textContent = "☀️ Mode clair";
+    }
+}
+window.onscroll = function() {
+    let hauteur = document.documentElement.scrollHeight - window.innerHeight;
+    let position = document.documentElement.scrollTop;
+    let progression = (position / hauteur) * 100;
+
+    document.getElementById("progression").style.width = progression + "%";
+};
+</script>
+<div id="particules"></div>
+</body>
+<footer>
+    <p>© 2026 - Mon premier site | Tous droits réservés</p>
+</footer>
+</html>
+Bienvenue sur mon site !
+Qui suis-je ?
+Bonjour ! J'apprends à créer des sites Internet.
+
+Mes passions
+Les jeux vidéo
+L'informatique
+Le football
