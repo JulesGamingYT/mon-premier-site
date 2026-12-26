@@ -1,186 +1,118 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<link rel="icon" type="image/png" href="images/favicon.png?v=2">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="images/favicon.png?v=3">
+<title>Mon premier site</title>
+
 <style>
-button {
-background-color: #007bff;
-color: white;
-padding: 12px 25px;
-border: none;
-border-radius: 10px;
-box-shadow: 0 0 10px #007bff;
-cursor: pointer;
-transition: 0.3s;
-}
-button:hover {
-background-color: #0056b3;
-}
-img {
-    transition: 0.3s;
-    max-width: 100%;
+* {
+    box-sizing: border-box;
 }
 
-img:hover {
-    transform: scale(1.05);
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #020617, #0f172a, #111827);
+    transition: 0.4s;
+    animation: apparition 1s ease;
 }
-.carte {
-    animation: apparition 1.5s ease;
-    background-color: #1e1e1e;
-    padding: 25px;
-    margin: 20px auto;
-    border-radius: 15px;
-    max-width: 600px;
-    box-shadow: 0 0 15px #00bfff;
-    transition: 0.3s;
+
+h1 {
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+    animation: apparition 1s ease;
 }
-.carte p {
-    text-shadow: 0 0 5px #00bfff;
+
+h2 {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
 }
-.carte:hover {
-    transform: scale(1.03);
-    box-shadow: 0 0 25px #00bfff;
-    transition: 0.3s;
+
+p {
+    line-height: 1.6;
 }
-.avatar {
-    width: 180px;
-height: 180px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 3px solid #00bfff;
-    box-shadow: 0 0 15px #00bfff;
-    display: block;
-margin: 15px auto;
-}
-.avatar:hover {
-    box-shadow: 0 0 30px #00bfff;
-    transform: scale(1.08);
-    transition: 0.3s;
-}
+
 nav {
-    margin-bottom: 20px;
-    footer {
-    background-color: #007bff;
-    padding: 15px;
-    margin-top: 30px;
-    font-size: 14px;
-}
-footer:hover {
-    background-color: #0056b3;
-    transition: 0.3s;
-}
-    background-color: #007bff;
+    background: #007bff;
     padding: 15px;
     margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 15px;
     font-weight: bold;
-}
-nav a:hover {
-    transform: scale(1.1);
-    color: #00bfff;
-    text-shadow: 0 0 10px #00bfff;
+    padding: 8px 12px;
+    border-radius: 8px;
     transition: 0.3s;
 }
-@media (max-width: 600px) {
-    nav a {
-        display: block;
-        margin: 10px;
-    }
 
-    h1 {
-        font-size: 24px;
-    }
-}
-body {
-    animation: apparition 1.5s ease;
-    transition: background 0.5s ease, color 0.5s ease;
-h2 {
-    text-shadow: 0 0 10px #00bfff;
-    animation: apparition 3s ease;
-}
-p {
-    animation: apparition 2s ease;
-}
-font-size: 16px;
-background: linear-gradient(135deg, #121212, #001f3f);
-color: white;
-font-family: Arial;
-text-align: center;
-}
-h1 {
-color: #00bfff;
-text-shadow: 0 0 10px #00bfff;
-animation: apparition 2s ease;
-}
-@keyframes apparition {
-    from {
-        opacity: 0;
-        transform: translateY(-20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-body.clair {
-    background: linear-gradient(135deg, #ffffff, #dbeafe);
-    color: #222222;
-}
-
-body.clair .carte {
-    transition: background-color 0.5s ease, box-shadow 0.5s ease;
-    background-color: #f0f0f0;
-    box-shadow: 0 0 15px #007bff;
-}
-
-body.clair nav {
-    background-color: #eeeeee;
-}
-#themeBtn {
-    box-shadow: 0 0 10px #00bfff;
-transition: 0.3s;
-    margin-bottom: 20px;
-}
-#themeBtn:hover {
+nav a:hover {
+    background: #00bfff;
     transform: scale(1.05);
-    box-shadow: 0 0 20px #00bfff;
 }
-#progression {
-    position: fixed;
-    top: 0;
-    left: 0;
-    height: 5px;
-    width: 0%;
-    background-color: #00bfff;
-    box-shadow: 0 0 10px #00bfff;
-    z-index: 9999;
+
+button {
+    background: #007bff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #007bff;
+    cursor: pointer;
+    transition: 0.3s;
+    margin: 8px;
 }
-#particules {
-    animation: bougerParticules 20s linear infinite;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    z-index: -1;
-    background-image: radial-gradient(#00bfff 1px, transparent 1px);
-    background-size: 50px 50px;
-    opacity: 0.25;
+
+button:hover {
+    background: #0056b3;
+    transform: translateY(-3px);
 }
-@keyframes bougerParticules {
-    from {
-        background-position: 0 0;
-    }
-    to {
-        background-position: 100px 100px;
-    }
+
+img {
+    max-width: 100%;
+    transition: 0.3s;
 }
+
+img:hover {
+    transform: scale(1.02);
+}
+
+.carte {
+    background: #1e1e1e;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 650px;
+    width: calc(100% - 30px);
+    box-shadow: 0 0 15px #00eaff;
+    animation: apparition 1s ease;
+}
+
+.carte p {
+    text-shadow: 0 0 5px rgba(0, 234, 255, 0.25);
+}
+
+.avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #00eaff;
+    box-shadow: 0 0 15px #00eaff;
+    display: block;
+    margin: 15px auto;
+}
+
 .social-links {
     display: flex;
     flex-wrap: wrap;
@@ -202,90 +134,202 @@ transition: 0.3s;
     background: #1d4ed8;
     transform: translateY(-3px);
 }
-</style>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mon premier site</title>
+footer {
+    background: #007bff;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+#themeBtn {
+    box-shadow: 0 0 10px #00eaff;
+    margin-bottom: 15px;
+}
+
+#progression {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 4px;
+    width: 0%;
+    background: #00eaff;
+    z-index: 1000;
+}
+
+#particules {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.25;
+    background-image: radial-gradient(#00eaff 1px, transparent 1px);
+    background-size: 45px 45px;
+    animation: bougerParticules 20s linear infinite;
+}
+
+body.clair {
+    background: linear-gradient(135deg, #e0f2fe, #ffffff);
+    color: #172033;
+}
+
+body.clair .carte {
+    background: #f0f0f0;
+    color: #172033;
+    box-shadow: 0 0 15px #2563eb;
+}
+
+body.clair h1,
+body.clair h2 {
+    color: #075985;
+    text-shadow: none;
+}
+
+body.clair nav {
+    background: #dbeafe;
+}
+
+body.clair nav a {
+    color: #172033;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bougerParticules {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 90px 90px;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
 <body>
+
 <div id="progression"></div>
-<button id="themeBtn" onclick="changerTheme()">☀️ Mode clair</button>
+<div id="particules"></div>
+
 <nav>
     <a href="#accueil">Accueil</a>
     <a href="#jeux">Jeux vidéo</a>
+    <a href="#informatique">Informatique</a>
     <a href="#football">Football</a>
     <a href="#videos">Vidéos YouTube</a>
     <a href="#contact">Contact</a>
 </nav>
-<section id="videos" class="carte">
-    <h2>Mes vidéos YouTube 🎬</h2>
-<a href="https://www.youtube.com/watch?v=ns6E9r5YFO8" target="_blank">
-    <img src="https://img.youtube.com/vi/ns6E9r5YFO8/hqdefault.jpg"
-         alt="Regarder ma vidéo sur YouTube"
-         style="width:100%; max-width:560px; border-radius:12px;">
-</a>
-<a href="https://www.youtube.com/watch?v=BRp6RnVNMcc" target="_blank">
-    <img src="https://img.youtube.com/vi/BRp6RnVNMcc/hqdefault.jpg"
-         alt="Regarder ma deuxième vidéo sur YouTube"
-         style="width:100%; max-width:560px; border-radius:12px;">
-</a>
-    <p>Retrouve ici mes vidéos gaming !</p>
-</section>
+
 <h1>Bienvenue sur mon site !</h1>
-<img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600" alt="Ambiance gaming" width="600" style="border-radius: 20px;">
-<div class="carte">
-<h2 id="accueil">Qui suis-je ?</h2>
-<img src="images/avatar-gaming.png" alt="Mon avatar gaming" class="avatar">
-<p>Salut ! Moi, c'est <strong>Jules</strong>, j'ai <strong>14 ans</strong>.</p>
 
-<p>Je suis passionné par les <strong>jeux vidéo</strong>, le <strong>football</strong> et l'<strong>informatique</strong>.</p>
+<img
+    src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600"
+    alt="Ambiance gaming"
+    width="600"
+    style="border-radius: 20px;"
+>
 
-<p>J'aime apprendre de nouvelles choses, notamment créer et améliorer des sites Internet.</p>
+<section class="carte" id="accueil">
+    <h2>Qui suis-je ?</h2>
 
-<p>Bienvenue sur mon site ! 😊</p>
-</div>
-<div class="carte">
-<ul>
-    <li>
-        <strong>🎮 Les jeux vidéo</strong>
-        <p>Les jeux vidéo font partie de mes loisirs préférés. J'aime découvrir de nouveaux jeux, relever des défis et m'amuser. J'aime particulièrement Granny et Roblox.</p>
-    </li>
+    <img src="images/avatar-gaming.png"
+         alt="Mon avatar gaming"
+         class="avatar">
 
-    <li>
-        <strong>💻 L'informatique</strong>
-        <p>J'aime beaucoup l'informatique et découvrir de nouvelles choses. J'aime apprendre à utiliser des logiciels, créer des projets et développer mon propre site Internet.</p>
-    </li>
+    <p>Salut ! Moi, c'est <strong>Jules</strong>.</p>
+    <p>Je suis passionné par les <strong>jeux vidéo</strong>, le <strong>football</strong> et l'<strong>informatique</strong>.</p>
+    <p>J'aime apprendre de nouvelles choses, notamment créer et améliorer des sites Internet.</p>
+    <p>Bienvenue sur mon site ! 😊</p>
+</section>
 
-    <li id="football">
-        <strong>⚽ Le football</strong>
-        <p>Le football est une de mes grandes passions. Je fais partie d'une équipe et j'adore jouer avec mes coéquipiers, participer aux matchs et donner le meilleur de moi-même.</p>
-    </li>
-</ul>
-<li id="videos"><a href="#videos">Vidéos YouTube</a></li>
-</ul>
-</div>
+<section class="carte" id="jeux">
+    <h2>🎮 Jeux vidéo</h2>
+    <p>Les jeux vidéo font partie de mes loisirs préférés. J'aime découvrir de nouveaux jeux, relever des défis et m'amuser.</p>
+    <p>J'aime particulièrement Granny et Roblox.</p>
+</section>
+
+<section class="carte" id="informatique">
+    <h2>💻 Informatique</h2>
+    <p>J'aime beaucoup l'informatique et découvrir de nouvelles choses.</p>
+    <p>J'aime apprendre à utiliser des logiciels, créer des projets et développer mon propre site Internet.</p>
+</section>
+
+<section class="carte" id="football">
+    <h2>⚽ Football</h2>
+    <p>Le football est une de mes grandes passions.</p>
+    <p>Je fais partie d'une équipe et j'adore jouer avec mes coéquipiers, participer aux matchs et donner le meilleur de moi-même.</p>
+</section>
+
 <button onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
     Découvrir mon site
 </button>
-<h2 id="contact">Me contacter</h2>
-<p>Tu peux me retrouver bientôt sur mes réseaux sociaux !</p>
-<div class="social-links">
-    <a href="https://www.tiktok.com/@juls.7g" target="_blank">TikTok : @juls.7g</a>
 
-    <a href="https://www.instagram.com/juls.7g/" target="_blank">Instagram : @juls.7g</a>
+<section class="carte" id="videos">
+    <h2>Mes vidéos YouTube 🎬</h2>
 
-    <a href="https://www.snapchat.com/add/gameurduytb" target="_blank">Snapchat : gameurduytb</a>
-</div>
-<button 
-    onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
-    style="margin-top: 30px;">
+    <a href="https://www.youtube.com/watch?v=ns6E9r5YFO8" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.youtube.com/vi/ns6E9r5YFO8/hqdefault.jpg"
+             alt="Regarder ma vidéo sur YouTube"
+             style="width:100%; max-width:560px; border-radius:12px;">
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=BRp6RnVNMcc" target="_blank" rel="noopener noreferrer">
+        <img src="https://img.youtube.com/vi/BRp6RnVNMcc/hqdefault.jpg"
+             alt="Regarder ma deuxième vidéo sur YouTube"
+             style="width:100%; max-width:560px; border-radius:12px;">
+    </a>
+
+    <p>Retrouve ici mes vidéos gaming !</p>
+</section>
+
+<section class="carte" id="contact">
+    <h2>Me contacter</h2>
+
+    <p>Retrouve-moi sur mes réseaux sociaux :</p>
+
+    <div class="social-links">
+        <a href="https://www.tiktok.com/@juls.7g" target="_blank" rel="noopener noreferrer">TikTok : @juls.7g</a>
+
+        <a href="https://www.instagram.com/juls.7g/" target="_blank" rel="noopener noreferrer">Instagram : @juls.7g</a>
+
+        <a href="https://www.snapchat.com/add/gameurduytb" target="_blank" rel="noopener noreferrer">Snapchat : gameurduytb</a>
+    </div>
+</section>
+
+<button id="themeBtn" onclick="changerTheme()">🌙 Changer de thème</button>
+
+<button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
     ↑ Retour en haut
 </button>
+
+<footer>
+    <p>© 2026 - Mon premier site | Créé avec passion 💙</p>
+</footer>
+
 <script>
 function changerTheme() {
     document.body.classList.toggle("clair");
 
-    let bouton = document.getElementById("themeBtn");
+    const bouton = document.getElementById("themeBtn");
 
     if (document.body.classList.contains("clair")) {
         bouton.textContent = "🌙 Mode sombre";
@@ -293,25 +337,16 @@ function changerTheme() {
         bouton.textContent = "☀️ Mode clair";
     }
 }
-window.onscroll = function() {
-    let hauteur = document.documentElement.scrollHeight - window.innerHeight;
-    let position = document.documentElement.scrollTop;
-    let progression = (position / hauteur) * 100;
+
+window.onscroll = function () {
+    const hauteur = document.documentElement.scrollHeight - window.innerHeight;
+    const progression = hauteur > 0
+        ? (window.scrollY / hauteur) * 100
+        : 0;
 
     document.getElementById("progression").style.width = progression + "%";
 };
 </script>
-<div id="particules"></div>
-</body>
-<footer>
-    <p>© 2026 - Mon premier site | Tous droits réservés</p>
-</footer>
-</html>
-Bienvenue sur mon site !
-Qui suis-je ?
-Bonjour ! J'apprends à créer des sites Internet.
 
-Mes passions
-Les jeux vidéo
-L'informatique
-Le football
+</body>
+</html>
