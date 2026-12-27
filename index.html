@@ -432,6 +432,15 @@ button:hover, .btn:hover, a.bouton:hover {
         0 0 25px #9b5cff88;
     border-color: #9b5cff;
 }
+.capture {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.capture:hover {
+    transform: translateY(-7px) scale(1.03);
+    box-shadow: 0 0 15px #9b5cff,
+                0 0 30px #9b5cff88;
+}
 html {
     scroll-behavior: smooth;
 }
@@ -482,6 +491,103 @@ a:hover {
         0 0 5px #9b5cff,
         0 0 15px #9b5cff;
 }
+.capture h3 {
+    color: #c99aff;
+    text-shadow: 0 0 8px #9b5cff;
+}
+
+.capture p {
+    font-size: 17px;
+    font-weight: bold;
+}
+.nombre-stat {
+    font-size: 38px !important;
+    font-weight: bold;
+    color: #c99aff;
+    text-shadow:
+        0 0 5px #9b5cff,
+        0 0 15px #9b5cff,
+        0 0 30px #7b2cff;
+    margin: 10px 0;
+}
+.progression-gaming {
+    width: 100%;
+    height: 12px;
+    background: #241536;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid #9b5cff;
+    margin: 15px 0;
+}
+
+.progression-remplie {
+    width: 75%;
+    height: 100%;
+    background: linear-gradient(90deg, #7b2cff, #d9b8ff);
+    border-radius: 20px;
+    box-shadow: 0 0 15px #9b5cff;
+    animation: progression 2s ease;
+}
+
+@keyframes progression {
+    from {
+        width: 0;
+    }
+    to {
+        width: 75%;
+    }
+}
+
+.texte-progression {
+    color: #c99aff;
+    text-align: center;
+    font-weight: bold;
+}
+.meteo-gaming {
+    background: #10091b;
+    border: 1px solid #9b5cff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px #9b5cff66;
+    transition: 0.3s ease;
+}
+
+.meteo-gaming:hover {
+    box-shadow: 0 0 15px #9b5cff,
+                0 0 30px #9b5cff88;
+    transform: translateY(-4px);
+}
+
+.meteo-gaming h3 {
+    color: #c99aff;
+    text-shadow: 0 0 8px #9b5cff;
+}
+
+.meteo-gaming p {
+    font-weight: bold;
+    color: white;
+}
+.lecteur-gaming {
+    background: #10091b;
+    border: 1px solid #9b5cff;
+    border-radius: 15px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: center;
+    box-shadow: 0 0 15px #9b5cff66;
+}
+
+.lecteur-gaming h3 {
+    color: #c99aff;
+    text-shadow: 0 0 8px #9b5cff;
+}
+
+.lecteur-gaming audio {
+    width: 100%;
+    margin-top: 10px;
+}
 </style>
 </head>
 
@@ -499,6 +605,7 @@ a:hover {
 
 <nav>
     <a href="#accueil">Accueil</a>
+    <a href="#tableau-de-bord">Tableau de bord</a>
     <a href="#jeux">Jeux vidéo</a>
     <a href="#informatique">Informatique</a>
     <a href="#football">Football</a>
@@ -516,7 +623,73 @@ a:hover {
     <p>Je suis passionné par les jeux vidéo, le football et l'informatique.</p>
     <p>J'aime apprendre de nouvelles choses, créer des projets et améliorer mon site Internet.</p>
 </section>
+<section class="carte" id="tableau-de-bord">
+    <h2>🎮 Mon tableau de bord gaming</h2>
+    <div class="progression-gaming">
+    <div class="progression-remplie"></div>
+</div>
+<div class="horloge-gaming">
+    🕒 Heure actuelle : <span id="heure"></span>
+</div>
+<div class="date-gaming">
+    📅 Nous sommes le <span id="date"></span>
+</div>
+<div class="meteo-gaming">
+    <h3>🌤️ Météo à Somain</h3>
+    <p id="temperature">Chargement...</p>
+    <p id="conditions"></p>
+    <p id="vent"></p>
+    <small>Données météo : Open-Meteo</small>
+</div>
+<div class="lecteur-gaming">
+    <h3>🎵 Ambiance Gaming</h3>
+    <p>Musique d'ambiance</p>
 
+    <audio id="musiqueGaming" controls loop>
+        <source src="musique/ambiance.mp3" type="audio/mpeg">
+        Ton navigateur ne prend pas en charge l'audio.
+    </audio>
+</div>
+<p class="texte-progression">Mon univers gaming évolue ! 🚀</p>
+    <p>Bienvenue dans mon univers gaming !</p>
+    <div class="captures">
+   <div class="capture">
+    <h3>🎮 Jeux</h3>
+    <p class="nombre-stat">02</p>
+    <p>Jeux préférés</p>
+</div>
+
+  <div class="capture">
+    <h3>📸 Captures</h3>
+    <p class="nombre-stat">04</p>
+    <p>Captures gaming</p>
+</div>
+
+   <div class="capture">
+    <h3>▶️ Vidéos</h3>
+    <p class="nombre-stat">02</p>
+    <p>Vidéos YouTube</p>
+</div>
+    <div class="captures">
+        <div class="capture">
+            <h3>🎯 Mes jeux</h3>
+            <p>Granny et Roblox</p>
+            <a href="#jeux" class="btn">Découvrir →</a>
+        </div>
+
+        <div class="capture">
+            <h3>📸 Ma galerie</h3>
+            <p>Mes meilleures captures</p>
+            <a href="#galerie" class="btn">Voir la galerie →</a>
+        </div>
+
+        <div class="capture">
+            <h3>▶️ Mes vidéos</h3>
+            <p>Retrouve mes vidéos YouTube</p>
+            <a href="#videos" class="btn">Voir mes vidéos →</a>
+        </div>
+    </div>
+</section>
 <section class="carte" id="jeux">
     <h2>🎮 Jeux vidéo</h2>
     <p>Les jeux vidéo font partie de mes loisirs préférés. J'aime découvrir de nouveaux jeux, relever des défis et m'amuser.</p>
@@ -652,6 +825,66 @@ const observateur = new IntersectionObserver((entrees) => {
 cartes.forEach((carte) => {
     observateur.observe(carte);
 });
+</script>
+<script>
+function actualiserHeure() {
+    const maintenant = new Date();
+
+    document.getElementById("heure").textContent =
+        maintenant.toLocaleTimeString("fr-FR");
+        document.getElementById("date").textContent =
+    maintenant.toLocaleDateString("fr-FR", {
+        weekday: "long",
+        day: "numeric",
+        month: "long",
+        year: "numeric"
+    });
+}
+
+actualiserHeure();
+setInterval(actualiserHeure, 1000);
+async function actualiserMeteo() {
+    try {
+        const reponse = await fetch(
+            "https://api.open-meteo.com/v1/forecast?latitude=50.36&longitude=3.28&current=temperature_2m,weather_code,wind_speed_10m&timezone=Europe%2FParis"
+        );
+
+        const donnees = await reponse.json();
+        const meteo = donnees.current;
+
+        document.getElementById("temperature").textContent =
+            "🌡️ Température : " + meteo.temperature_2m + " °C";
+
+        document.getElementById("vent").textContent =
+            "💨 Vent : " + meteo.wind_speed_10m + " km/h";
+
+        const conditions = {
+            0: "☀️ Ciel dégagé",
+            1: "🌤️ Peu nuageux",
+            2: "⛅ Partiellement nuageux",
+            3: "☁️ Couvert",
+            45: "🌫️ Brouillard",
+            48: "🌫️ Brouillard givrant",
+            51: "🌦️ Bruine légère",
+            61: "🌧️ Pluie légère",
+            63: "🌧️ Pluie modérée",
+            65: "🌧️ Forte pluie",
+            71: "🌨️ Neige légère",
+            80: "🌦️ Averses",
+            95: "⛈️ Orage"
+        };
+
+        document.getElementById("conditions").textContent =
+            conditions[meteo.weather_code] || "🌥️ Conditions variables";
+
+    } catch (erreur) {
+        document.getElementById("temperature").textContent =
+            "Météo temporairement indisponible.";
+    }
+}
+
+actualiserMeteo();
+setInterval(actualiserMeteo, 600000);
 </script>
 </body>
 </html>
